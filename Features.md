@@ -12,7 +12,7 @@ At line 40 you will find :
 
 `#define AXIS_Q_TYPE 	ROTARY 		//  true  -> rotary`
 
-then at line 57 you : 
+then at line 57 you find: 
 
 `// rotary axis`
 
