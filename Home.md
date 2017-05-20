@@ -1,6 +1,6 @@
-Welcome to the GCV wiki! Please feel free to modify these pages to help keep GrblQ up-to-date!
+Welcome to the GrblQ wiki! Please feel free to modify these pages to help keep '**GrblQ**' up-to-date!
 
-**All texts have been translated by 'GOOGLE**.
+**_All texts have been translated by 'GOOGLE'_**.
 
 ### About GrblQ (Quatro)
 
@@ -12,3 +12,7 @@ and more recently by the work 4-axes of Guérizec Daniel (@dguerizec) [grbl 4-ax
 She tries to manage **one** fourth axis to choose from:
 - rotating (A or B or C) or
 - linear (U or V or W)
+
+### Tests
+
+To date (May 20, 2017) the tests are incomplete on this version.
