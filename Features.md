@@ -40,7 +40,7 @@ line 49 pinout for directions :
 - #define X_DIRECTION_BIT   1 // MEGA2560 Digital Pin 23
 - #define Y_DIRECTION_BIT   3 // MEGA2560 Digital Pin 25
 - #define Z_DIRECTION_BIT   5 // MEGA2560 Digital Pin 27
-- #define Q_DIRECTION_BIT	  7 // MEGA2560 Digital Pin 29
+- #define Q_DIRECTION_BIT   7 // MEGA2560 Digital Pin 29
 
 line 60 pinout for disable out :
 - #define STEPPERS_DISABLE_BIT   7 // MEGA2560 Digital Pin 30
@@ -51,3 +51,4 @@ line 68 pinout for limits :
 - #define Y_LIMIT_BIT     5 // MEGA2560 Digital Pin 11
 - #define Z_LIMIT_BIT     6 // MEGA2560 Digital Pin 12
 - #define Q_LIMIT_BIT     7  // MEGA2560 Digital Pin 13
+
