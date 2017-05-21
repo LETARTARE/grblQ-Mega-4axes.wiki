@@ -52,3 +52,6 @@ line 68 pinout for limits :
 - #define Z_LIMIT_BIT     6 // MEGA2560 Digital Pin 12
 - #define Q_LIMIT_BIT     7  // MEGA2560 Digital Pin 13
 
+
+![Pinout GrblQ](https://github.com/LETARTARE/grbl-Mega/blob/Images/mega2560-Q.png)
+
