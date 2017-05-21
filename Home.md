@@ -16,3 +16,7 @@ She tries to manage **one** fourth axis to choose from:
 ### Tests
 
 To date (May 20, 2017) the tests are incomplete on this version.
+
+It should be noted that the linear axes have not been tested by lack of equipment!
+
+For rotary axes, the set of tests focused on the use of commands 'G0/G1' in synchronism with the 'X/Y/Z'; use with 'G2/G3' is not supported.
