@@ -4,7 +4,7 @@ Welcome to the GrblQ wiki! Please feel free to modify these pages to help keep '
 
 ### About GrblQ (Quatro)
 
-This version is based on the famous [Grbl-1.1](https://github.com/gnea/grbl) of Sonny Jeon (@chamnit) 
+This version is based on the famous [Grbl-1.1](https://github.com/gnea/grbl-Mega) of Sonny Jeon (@chamnit) 
 
 She is also inspired by :
 - the older version [6-axis](https://github.com/electrokean/grbl/tree/6-AXIS) provided by Kean Maizels (@electrokean)
