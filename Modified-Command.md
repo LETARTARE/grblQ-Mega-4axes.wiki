@@ -1,3 +1,8 @@
+**Welcome Message**
+
+    GrblQ X.Xx ['$' for Help]
+
+
 **$I - View build info**
 
 The answer [OPT:...?] is modified : ? is an integer in [0..6]
