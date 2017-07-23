@@ -23,4 +23,4 @@ It should be noted that the linear axes have not been tested by lack of equipmen
 
 For rotary axes, the set of tests focused on the use of commands 'G0/G1' in synchronism with the 'X/Y/Z'.
 
-Use with 'G2/G3' is not supported.
+Use Q with 'G2/G3' is not supported.
