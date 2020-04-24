@@ -1,6 +1,6 @@
 Welcome to the GrblQ wiki! Please feel free to modify these pages to help keep '**GrblQ**' up-to-date!
 
-**_All texts have been translated by 'GOOGLE'_**.
+**_All texts have been translated by 'DEEPL'_**.
 
 ### About GrblQ (Quatro)
 
